@@ -1,2 +1,3 @@
-# modern-music-streaming-lkgr
-Automated issue comment bot repository
+# Modern Music Streaming Lkgr
+
+Automated issue comment bot repository.
